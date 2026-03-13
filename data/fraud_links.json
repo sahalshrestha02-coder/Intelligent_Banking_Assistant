@@ -1,0 +1,20 @@
+[
+  {
+    "from_customer": "CUST0018",
+    "to_customer": "CUST0039",
+    "reason": "shared_device",
+    "confidence": 0.72
+  },
+  {
+    "from_customer": "CUST0037",
+    "to_customer": "CUST0040",
+    "reason": "shared_device",
+    "confidence": 0.76
+  },
+  {
+    "from_customer": "CUST0015",
+    "to_customer": "CUST0049",
+    "reason": "timing_correlation",
+    "confidence": 0.88
+  }
+]

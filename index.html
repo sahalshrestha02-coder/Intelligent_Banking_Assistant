@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinCore | Intelligent Banking Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+            <div class="logo">
+                <div class="logo-mark">
+                    <div class="logo-icon">🏦</div>
+                    <div class="logo-name">FinCore</div>
+                </div>
+                <div class="logo-sub">Intelligent Banking Assistant</div>
+            </div>
+
+            <div class="nav">
+                <div class="nav-section">Assistant</div>
+                <a class="nav-item active" href="#" onclick="switchPage('chat')">
+                    <div class="nav-dot" style="background:#3b82f6"></div>
+                    <span class="nav-label">Chat</span>
+                    <span class="nav-badge">NEW</span>
+                </a>
+
+                <div class="nav-section" style="margin-top:4px">Monitor</div>
+                <a class="nav-item" href="#" onclick="switchPage('fraud')">
+                    <div class="nav-dot" style="background:#ef4444"></div>
+                    <span class="nav-label">Fraud Monitor</span>
+                    <span class="nav-badge" id="fraudCount">0</span>
+                </a>
+                <a class="nav-item" href="#" onclick="switchPage('audit')">
+                    <div class="nav-dot" style="background:#22c55e"></div>
+                    <span class="nav-label">Audit Trail</span>
+                    <span class="nav-badge" id="auditCount">0</span>
+                </a>
+                <a class="nav-item" href="#" onclick="switchPage('graph')">
+                    <div class="nav-dot" style="background:#a78bfa"></div>
+                    <span class="nav-label">Agent Graph</span>
+                </a>
+                <a class="nav-item" href="#" onclick="switchPage('health')">
+                    <div class="nav-dot" style="background:#14b8a6"></div>
+                    <span class="nav-label">System Health</span>
+                </a>
+            </div>
+
+            <div class="cust-select">
+                <div class="cust-label">Active Customer</div>
+                <select class="cust-picker" id="custPicker" onchange="onCustomerChange()">
+                    <option value="CUST0001" data-seg="premium" data-score="889" data-name="Aarav Sharma">Aarav Sharma
+                    </option>
+                    <option value="CUST0002" data-seg="retail" data-score="742" data-name="Priya Patel">Priya Patel
+                    </option>
+                    <option value="CUST0003" data-seg="retail" data-score="685" data-name="Rohan Mehta">Rohan Mehta
+                    </option>
+                    <option value="CUST0004" data-seg="premium" data-score="767" data-name="Anjali Singh">Anjali Singh
+                    </option>
+                    <option value="CUST0006" data-seg="msme" data-score="633" data-name="Deepa Iyer">Deepa Iyer</option>
+                    <option value="CUST0013" data-seg="retail" data-score="630" data-name="Amit Agarwal">Amit Agarwal
+                    </option>
+                    <option value="CUST0016" data-seg="premium" data-score="865" data-name="Meera Nambiar">Meera Nambiar
+                    </option>
+                    <option value="CUST0020" data-seg="premium" data-score="795" data-name="Ritu Malhotra">Ritu Malhotra
+                    </option>
+                </select>
+                <div class="cust-info" id="custInfo"></div>
+            </div>
+        </div>
+
+        <!-- MAIN -->
+        <div class="main">
+            <div class="topbar">
+                <div>
+                    <div class="topbar-title">Chat Assistant</div>
+                    <div class="topbar-sub">Ask anything about your account, loans, or transactions</div>
+                </div>
+                <div style="display:flex;gap:8px;align-items:center">
+                    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text3)"
+                        id="sessionId"></div>
+                    <div style="width:7px;height:7px;border-radius:50%;background:var(--green)" id="statusDot"></div>
+                </div>
+            </div>
+
+            <div class="fraud-banner" id="fraudBanner">
+                <div class="fraud-pulse"></div>
+                <div class="fraud-text" id="fraudBannerText">
+                    Fraud detected - session requires human review.
+                </div>
+                <button class="fraud-btn" onclick="switchPage('chat'); scrollToFraudCard();">Review ➔</button>
+            </div>
+
+            <!-- PAGES -->
+            <div id="chatPage" class="page-content active"
+                style="display: flex; flex-direction: column; flex: 1; overflow: hidden;">
+                <div class="messages" id="messages">
+                    <div class="welcome" id="welcome">
+                        <div class="welcome-icon">🏦</div>
+                        <div class="welcome-title">How can I help you today?</div>
+                        <div class="welcome-sub">Ask me about your balance, loans, transactions, or compliance. I'll
+                            pull live data from Neo4j and explain my reasoning.</div>
+                        <div class="quick-queries">
+                            <div class="qq" onclick="sendQuick(this)">What is my account balance?</div>
+                            <div class="qq" onclick="sendQuick(this)">Am I eligible for a 20L home loan?</div>
+                            <div class="qq" onclick="sendQuick(this)">I see a transaction I didn't make</div>
+                            <div class="qq" onclick="sendQuick(this)">Show inactive accounts</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-area">
+                    <div class="input-wrap">
+                        <textarea id="queryInput" placeholder="Ask about your account..." rows="1"
+                            onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+                        <button class="send-btn" id="sendBtn" onclick="sendQuery()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 2L11 13" />
+                                <path d="M22 2L15 22 11 13 2 9l20-7z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="input-hint">
+                        <span id="apiStatus"> Fast API Connected</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fraudPage" class="page-content" style="display:none; padding: 24px; overflow-y: auto; flex: 1;">
+                <h2 style="margin-bottom: 20px;">Fraud Monitor</h2>
+                <div id="fraudList"></div>
+            </div>
+
+            <div id="auditPage" class="page-content" style="display:none; padding: 24px; overflow-y: auto; flex: 1;">
+                <h2 style="margin-bottom: 20px;">Audit Trail</h2>
+                <div id="auditList"></div>
+            </div>
+
+            <div id="healthPage" class="page-content" style="display:none; padding: 24px; overflow-y: auto; flex: 1;">
+                <h2 style="margin-bottom: 20px;">System Health</h2>
+                <div id="healthStatus"></div>
+            </div>
+
+            <div id="graphPage" class="page-content"
+                style="display:none; padding: 24px; overflow-y: auto; flex: 1; height: 100%; flex-direction: column;">
+                <h2 style="margin-bottom: 20px;">Agent Graph</h2>
+                <div id="cy"
+                    style="flex: 1; width: 100%; min-height: 500px; background: var(--surf2); border-radius: 12px; border: 1px solid var(--border)">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

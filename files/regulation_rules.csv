@@ -1,0 +1,9 @@
+id,source,title,description,effective_date,applies_to
+REG001,RBI,Home Loan LTV Ratio,"Loan-to-value ratio must not exceed 80% for home loans above ₹30L. For loans above ₹75L, max LTV is 75%.",2022-01-01,home
+REG002,RBI,Personal Loan Debt-to-Income Limit,Total EMI obligations must not exceed 50% of net monthly income for retail personal loans.,2023-04-01,personal
+REG003,RBI,MSME Loan Priority Sector,MSME loans up to ₹10 crore classified as priority sector. GST registration mandatory for loans above ₹25L.,2021-07-01,msme
+REG004,RBI,KYC Verification Mandatory,Full KYC verification required before disbursement of any loan product. Video KYC acceptable for amounts below ₹2L.,2020-01-01,all
+REG005,RBI,Fraud Reporting Obligation,Banks must report fraud cases above ₹1 lakh to RBI within 3 weeks of detection. Cases above ₹50L to be reported within 1 week.,2023-01-01,fraud
+REG006,DPDP,Data Privacy Consent,Customer consent required before sharing personal data with third-party credit bureaus. Consent must be explicit and revocable.,2023-09-01,all
+REG007,RBI,Dormant Account Guidelines,Accounts inactive for 24 months classified as dormant. Bank must notify customer before classifying. Reactivation requires KYC refresh.,2019-01-01,savings|current
+REG008,RBI,Car Loan Maximum Tenure,"Maximum tenure for car loans is 84 months for new vehicles, 60 months for used vehicles. LTV max 85% for new, 70% for used.",2022-06-01,car

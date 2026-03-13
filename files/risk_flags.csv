@@ -1,0 +1,32 @@
+id,transaction_id,type,severity,description,flagged_date,resolved
+FLAGC1F4BBA9,TXN46D8A4D2,geolocation,high,Transaction originated from unusual location,2026-01-27T10:05:04,False
+FLAGE5AF2B81,TXN262003F7,amount_anomaly,high,Amount significantly exceeds customer's normal pattern,2026-02-19T10:05:04,False
+FLAG83F5F47D,TXN45D04C78,pattern_match,medium,Matches known fraud pattern in system,2026-02-15T10:05:04,False
+FLAG26D5CFF3,TXN5E4B4E7F,geolocation,medium,Transaction originated from unusual location,2026-02-20T10:05:04,False
+FLAG11CFE94B,TXN4AC4F38E,unknown_payee,medium,Payee not seen in customer's transaction history,2026-01-11T10:05:04,False
+FLAG25DBD503,TXN5FBB1766,geolocation,medium,Transaction originated from unusual location,2026-02-06T10:05:04,False
+FLAG5DC59D03,TXN9AE3E4CB,pattern_match,medium,Matches known fraud pattern in system,2026-01-30T10:05:04,False
+FLAGDC34D762,TXN2063E3A9,geolocation,high,Transaction originated from unusual location,2026-01-14T10:05:04,False
+FLAGA3EC6C0E,TXN0261B27C,amount_anomaly,high,Amount significantly exceeds customer's normal pattern,2026-03-08T10:05:04,False
+FLAG2F1E514A,TXN610A3FA5,velocity,medium,Multiple high-value transactions in short window,2026-02-17T10:05:04,False
+FLAGD539748F,TXND9D46435,pattern_match,medium,Matches known fraud pattern in system,2026-02-05T10:05:04,False
+FLAG22C0D785,TXN8DA23A9E,pattern_match,high,Matches known fraud pattern in system,2026-01-13T10:05:04,False
+FLAG71E132AF,TXN00DC402C,velocity,medium,Multiple high-value transactions in short window,2026-02-04T10:05:04,False
+FLAGCD36E58C,TXN6E1777C8,geolocation,high,Transaction originated from unusual location,2026-01-30T10:05:04,False
+FLAGB0302030,TXN41062900,amount_anomaly,medium,Amount significantly exceeds customer's normal pattern,2026-02-22T10:05:04,False
+FLAG1FFA1BBF,TXN9FB76AE0,geolocation,high,Transaction originated from unusual location,2026-01-30T10:05:04,False
+FLAG9ACAC9BD,TXNAC2E568E,velocity,medium,Multiple high-value transactions in short window,2026-02-04T10:05:04,False
+FLAGDB8391E9,TXN4F4BE064,amount_anomaly,medium,Amount significantly exceeds customer's normal pattern,2026-01-21T10:05:04,False
+FLAGED2885F3,TXNE3075ED7,unknown_payee,high,Payee not seen in customer's transaction history,2026-02-20T10:05:04,False
+FLAG8D5C9687,TXND457183B,unknown_payee,medium,Payee not seen in customer's transaction history,2026-01-23T10:05:04,False
+FLAG38EEC615,TXNAAA5E128,amount_anomaly,medium,Amount significantly exceeds customer's normal pattern,2026-01-24T10:05:04,False
+FLAG920C5B78,TXN6F10A1D3,unknown_payee,medium,Payee not seen in customer's transaction history,2026-02-28T10:05:04,False
+FLAG4EF65497,TXN694AE868,amount_anomaly,high,Amount significantly exceeds customer's normal pattern,2025-12-31T10:05:04,False
+FLAGDEA2627E,TXN6C311A5C,geolocation,high,Transaction originated from unusual location,2026-01-21T10:05:04,False
+FLAGFE0E5AC4,TXN46FA2D51,geolocation,high,Transaction originated from unusual location,2026-01-06T10:05:04,False
+FLAG5EC76330,TXN397FA880,velocity,high,Multiple high-value transactions in short window,2026-03-04T10:05:04,False
+FLAGDD50FE5E,TXN7D2C728A,geolocation,medium,Transaction originated from unusual location,2026-01-27T10:05:04,False
+FLAG56725481,TXN2C250F70,geolocation,high,Transaction originated from unusual location,2025-12-17T10:05:04,False
+FLAG0CB93D06,TXNBC1F812F,velocity,medium,Multiple high-value transactions in short window,2026-02-04T10:05:04,False
+FLAG55EE087C,TXN1906932C,pattern_match,medium,Matches known fraud pattern in system,2026-03-07T10:05:04,False
+FLAG0A214E4D,TXN8E8AFEED,pattern_match,medium,Matches known fraud pattern in system,2026-02-07T10:05:04,False

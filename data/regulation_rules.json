@@ -1,0 +1,83 @@
+[
+  {
+    "id": "REG001",
+    "source": "RBI",
+    "title": "Home Loan LTV Ratio",
+    "description": "Loan-to-value ratio must not exceed 80% for home loans above \u20b930L. For loans above \u20b975L, max LTV is 75%.",
+    "effective_date": "2022-01-01",
+    "applies_to": [
+      "home"
+    ]
+  },
+  {
+    "id": "REG002",
+    "source": "RBI",
+    "title": "Personal Loan Debt-to-Income Limit",
+    "description": "Total EMI obligations must not exceed 50% of net monthly income for retail personal loans.",
+    "effective_date": "2023-04-01",
+    "applies_to": [
+      "personal"
+    ]
+  },
+  {
+    "id": "REG003",
+    "source": "RBI",
+    "title": "MSME Loan Priority Sector",
+    "description": "MSME loans up to \u20b910 crore classified as priority sector. GST registration mandatory for loans above \u20b925L.",
+    "effective_date": "2021-07-01",
+    "applies_to": [
+      "msme"
+    ]
+  },
+  {
+    "id": "REG004",
+    "source": "RBI",
+    "title": "KYC Verification Mandatory",
+    "description": "Full KYC verification required before disbursement of any loan product. Video KYC acceptable for amounts below \u20b92L.",
+    "effective_date": "2020-01-01",
+    "applies_to": [
+      "all"
+    ]
+  },
+  {
+    "id": "REG005",
+    "source": "RBI",
+    "title": "Fraud Reporting Obligation",
+    "description": "Banks must report fraud cases above \u20b91 lakh to RBI within 3 weeks of detection. Cases above \u20b950L to be reported within 1 week.",
+    "effective_date": "2023-01-01",
+    "applies_to": [
+      "fraud"
+    ]
+  },
+  {
+    "id": "REG006",
+    "source": "DPDP",
+    "title": "Data Privacy Consent",
+    "description": "Customer consent required before sharing personal data with third-party credit bureaus. Consent must be explicit and revocable.",
+    "effective_date": "2023-09-01",
+    "applies_to": [
+      "all"
+    ]
+  },
+  {
+    "id": "REG007",
+    "source": "RBI",
+    "title": "Dormant Account Guidelines",
+    "description": "Accounts inactive for 24 months classified as dormant. Bank must notify customer before classifying. Reactivation requires KYC refresh.",
+    "effective_date": "2019-01-01",
+    "applies_to": [
+      "savings",
+      "current"
+    ]
+  },
+  {
+    "id": "REG008",
+    "source": "RBI",
+    "title": "Car Loan Maximum Tenure",
+    "description": "Maximum tenure for car loans is 84 months for new vehicles, 60 months for used vehicles. LTV max 85% for new, 70% for used.",
+    "effective_date": "2022-06-01",
+    "applies_to": [
+      "car"
+    ]
+  }
+]

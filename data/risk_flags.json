@@ -1,0 +1,281 @@
+[
+  {
+    "id": "FLAGC1F4BBA9",
+    "transaction_id": "TXN46D8A4D2",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-27T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGE5AF2B81",
+    "transaction_id": "TXN262003F7",
+    "type": "amount_anomaly",
+    "severity": "high",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2026-02-19T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG83F5F47D",
+    "transaction_id": "TXN45D04C78",
+    "type": "pattern_match",
+    "severity": "medium",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-02-15T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG26D5CFF3",
+    "transaction_id": "TXN5E4B4E7F",
+    "type": "geolocation",
+    "severity": "medium",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-02-20T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG11CFE94B",
+    "transaction_id": "TXN4AC4F38E",
+    "type": "unknown_payee",
+    "severity": "medium",
+    "description": "Payee not seen in customer's transaction history",
+    "flagged_date": "2026-01-11T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG25DBD503",
+    "transaction_id": "TXN5FBB1766",
+    "type": "geolocation",
+    "severity": "medium",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-02-06T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG5DC59D03",
+    "transaction_id": "TXN9AE3E4CB",
+    "type": "pattern_match",
+    "severity": "medium",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-01-30T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGDC34D762",
+    "transaction_id": "TXN2063E3A9",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-14T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGA3EC6C0E",
+    "transaction_id": "TXN0261B27C",
+    "type": "amount_anomaly",
+    "severity": "high",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2026-03-08T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG2F1E514A",
+    "transaction_id": "TXN610A3FA5",
+    "type": "velocity",
+    "severity": "medium",
+    "description": "Multiple high-value transactions in short window",
+    "flagged_date": "2026-02-17T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGD539748F",
+    "transaction_id": "TXND9D46435",
+    "type": "pattern_match",
+    "severity": "medium",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-02-05T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG22C0D785",
+    "transaction_id": "TXN8DA23A9E",
+    "type": "pattern_match",
+    "severity": "high",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-01-13T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG71E132AF",
+    "transaction_id": "TXN00DC402C",
+    "type": "velocity",
+    "severity": "medium",
+    "description": "Multiple high-value transactions in short window",
+    "flagged_date": "2026-02-04T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGCD36E58C",
+    "transaction_id": "TXN6E1777C8",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-30T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGB0302030",
+    "transaction_id": "TXN41062900",
+    "type": "amount_anomaly",
+    "severity": "medium",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2026-02-22T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG1FFA1BBF",
+    "transaction_id": "TXN9FB76AE0",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-30T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG9ACAC9BD",
+    "transaction_id": "TXNAC2E568E",
+    "type": "velocity",
+    "severity": "medium",
+    "description": "Multiple high-value transactions in short window",
+    "flagged_date": "2026-02-04T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGDB8391E9",
+    "transaction_id": "TXN4F4BE064",
+    "type": "amount_anomaly",
+    "severity": "medium",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2026-01-21T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGED2885F3",
+    "transaction_id": "TXNE3075ED7",
+    "type": "unknown_payee",
+    "severity": "high",
+    "description": "Payee not seen in customer's transaction history",
+    "flagged_date": "2026-02-20T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG8D5C9687",
+    "transaction_id": "TXND457183B",
+    "type": "unknown_payee",
+    "severity": "medium",
+    "description": "Payee not seen in customer's transaction history",
+    "flagged_date": "2026-01-23T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG38EEC615",
+    "transaction_id": "TXNAAA5E128",
+    "type": "amount_anomaly",
+    "severity": "medium",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2026-01-24T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG920C5B78",
+    "transaction_id": "TXN6F10A1D3",
+    "type": "unknown_payee",
+    "severity": "medium",
+    "description": "Payee not seen in customer's transaction history",
+    "flagged_date": "2026-02-28T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG4EF65497",
+    "transaction_id": "TXN694AE868",
+    "type": "amount_anomaly",
+    "severity": "high",
+    "description": "Amount significantly exceeds customer's normal pattern",
+    "flagged_date": "2025-12-31T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGDEA2627E",
+    "transaction_id": "TXN6C311A5C",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-21T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGFE0E5AC4",
+    "transaction_id": "TXN46FA2D51",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-06T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG5EC76330",
+    "transaction_id": "TXN397FA880",
+    "type": "velocity",
+    "severity": "high",
+    "description": "Multiple high-value transactions in short window",
+    "flagged_date": "2026-03-04T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAGDD50FE5E",
+    "transaction_id": "TXN7D2C728A",
+    "type": "geolocation",
+    "severity": "medium",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2026-01-27T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG56725481",
+    "transaction_id": "TXN2C250F70",
+    "type": "geolocation",
+    "severity": "high",
+    "description": "Transaction originated from unusual location",
+    "flagged_date": "2025-12-17T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG0CB93D06",
+    "transaction_id": "TXNBC1F812F",
+    "type": "velocity",
+    "severity": "medium",
+    "description": "Multiple high-value transactions in short window",
+    "flagged_date": "2026-02-04T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG55EE087C",
+    "transaction_id": "TXN1906932C",
+    "type": "pattern_match",
+    "severity": "medium",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-03-07T10:05:04",
+    "resolved": false
+  },
+  {
+    "id": "FLAG0A214E4D",
+    "transaction_id": "TXN8E8AFEED",
+    "type": "pattern_match",
+    "severity": "medium",
+    "description": "Matches known fraud pattern in system",
+    "flagged_date": "2026-02-07T10:05:04",
+    "resolved": false
+  }
+]

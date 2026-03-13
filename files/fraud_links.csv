@@ -1,0 +1,4 @@
+from_customer,to_customer,reason,confidence
+CUST0018,CUST0039,shared_device,0.72
+CUST0037,CUST0040,shared_device,0.76
+CUST0015,CUST0049,timing_correlation,0.88

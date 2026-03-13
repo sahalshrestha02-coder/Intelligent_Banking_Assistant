@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PROD001",
+    "name": "FinCore Basic Savings",
+    "category": "savings",
+    "min_balance": 1000,
+    "interest_rate": 3.5,
+    "eligibility_criteria": "{\"min_age\": 18, \"kyc\": \"verified\"}"
+  },
+  {
+    "id": "PROD002",
+    "name": "FinCore Premium Savings",
+    "category": "savings",
+    "min_balance": 25000,
+    "interest_rate": 4.0,
+    "eligibility_criteria": "{\"min_age\": 21, \"kyc\": \"verified\", \"min_income\": 500000}"
+  },
+  {
+    "id": "PROD003",
+    "name": "FinCore Salary Account",
+    "category": "savings",
+    "min_balance": 0,
+    "interest_rate": 3.5,
+    "eligibility_criteria": "{\"employment\": \"salaried\", \"kyc\": \"verified\"}"
+  },
+  {
+    "id": "PROD004",
+    "name": "FinCore Current Plus",
+    "category": "current",
+    "min_balance": 10000,
+    "interest_rate": 0.0,
+    "eligibility_criteria": "{\"business_vintage_years\": 1, \"kyc\": \"verified\"}"
+  },
+  {
+    "id": "PROD005",
+    "name": "FinCore Current Pro",
+    "category": "current",
+    "min_balance": 50000,
+    "interest_rate": 0.0,
+    "eligibility_criteria": "{\"business_vintage_years\": 2, \"min_turnover\": 1000000}"
+  },
+  {
+    "id": "PROD006",
+    "name": "FinCore FD Classic",
+    "category": "fd",
+    "min_balance": 10000,
+    "interest_rate": 6.5,
+    "eligibility_criteria": "{\"kyc\": \"verified\"}"
+  },
+  {
+    "id": "PROD007",
+    "name": "FinCore FD Premium",
+    "category": "fd",
+    "min_balance": 100000,
+    "interest_rate": 7.2,
+    "eligibility_criteria": "{\"kyc\": \"verified\", \"segment\": \"premium\"}"
+  },
+  {
+    "id": "PROD008",
+    "name": "FinCore Home Loan",
+    "category": "loan",
+    "min_balance": 0,
+    "interest_rate": 8.5,
+    "eligibility_criteria": "{\"min_credit_score\": 700, \"min_income\": 400000}"
+  },
+  {
+    "id": "PROD009",
+    "name": "FinCore Personal Loan",
+    "category": "loan",
+    "min_balance": 0,
+    "interest_rate": 14.0,
+    "eligibility_criteria": "{\"min_credit_score\": 680, \"max_dti\": 0.5}"
+  },
+  {
+    "id": "PROD010",
+    "name": "FinCore Car Loan",
+    "category": "loan",
+    "min_balance": 0,
+    "interest_rate": 9.5,
+    "eligibility_criteria": "{\"min_credit_score\": 680, \"min_income\": 300000}"
+  },
+  {
+    "id": "PROD011",
+    "name": "FinCore MSME Loan",
+    "category": "loan",
+    "min_balance": 0,
+    "interest_rate": 12.0,
+    "eligibility_criteria": "{\"segment\": \"msme\", \"gstin_required\": true}"
+  },
+  {
+    "id": "PROD012",
+    "name": "FinCore Education Loan",
+    "category": "loan",
+    "min_balance": 0,
+    "interest_rate": 9.0,
+    "eligibility_criteria": "{\"min_age\": 18, \"max_age\": 35}"
+  },
+  {
+    "id": "PROD013",
+    "name": "FinCore Platinum Card",
+    "category": "credit_card",
+    "min_balance": 0,
+    "interest_rate": 36.0,
+    "eligibility_criteria": "{\"min_credit_score\": 750, \"min_income\": 600000}"
+  },
+  {
+    "id": "PROD014",
+    "name": "FinCore Gold Card",
+    "category": "credit_card",
+    "min_balance": 0,
+    "interest_rate": 42.0,
+    "eligibility_criteria": "{\"min_credit_score\": 700, \"min_income\": 400000}"
+  },
+  {
+    "id": "PROD015",
+    "name": "FinCore Demat Account",
+    "category": "investment",
+    "min_balance": 0,
+    "interest_rate": 0.0,
+    "eligibility_criteria": "{\"kyc\": \"verified\", \"pan_required\": true}"
+  }
+]
